@@ -1,4 +1,4 @@
-# AIML-Practical-Ricky-Pariya-RU-25-11158
+# AIML-Practical-prakash_10985
 
 # Intro to AIML — Practicals 
 
